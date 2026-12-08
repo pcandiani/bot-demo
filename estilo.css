@@ -1,0 +1,8 @@
+:root { color-scheme: light dark; --acento: #128c7e; }
+body { margin: 0; font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.25rem 1rem; }
+h1 { margin: 0 0 .25rem; font-size: 2rem; }
+h2 { margin-top: 2rem; font-size: 1.2rem; }
+.sub { margin-top: 0; opacity: .7; }
+a { color: var(--acento); }
+footer { max-width: 42rem; margin: 2rem auto; padding: 0 1.25rem; font-size: .85rem; opacity: .6; }
